@@ -108,7 +108,7 @@
                 <version>3.5.1</version>
                 <configuration>
                     <to>
-                        <image>mamtakumawat/cards:v1</image>
+                        <image>mamtakumawat/cards:v2</image>
                     </to>
                 </configuration>
             </plugin>
